@@ -1,0 +1,241 @@
+dataset,algorithm,feature,coefficient,abs_coefficient
+real_bike_sharing,ADMM,hr_4,-0.5543014626300786,0.5543014626300786
+real_bike_sharing,ADMM,hr_3,-0.4718575179036652,0.4718575179036652
+real_bike_sharing,ADMM,hr_2,-0.4090659591398163,0.4090659591398163
+real_bike_sharing,ADMM,hr_5,-0.3873474135930541,0.3873474135930541
+real_bike_sharing,ADMM,hr_1,-0.3369443116297995,0.3369443116297995
+real_bike_sharing,ADMM,hr_0,-0.2234041119306528,0.2234041119306528
+real_bike_sharing,ADMM,hr_6,-0.1670727612652796,0.1670727612652796
+real_bike_sharing,ADMM,atemp,0.158632696068156,0.158632696068156
+real_bike_sharing,ADMM,temp,0.1503478513470284,0.1503478513470284
+real_bike_sharing,ADMM,hr_17,0.1320795290897523,0.1320795290897523
+real_bike_sharing,ADMM,season_1,-0.112397283649415,0.112397283649415
+real_bike_sharing,ADMM,hr_23,-0.1056751947862819,0.1056751947862819
+real_bike_sharing,ADMM,hr_18,0.1016459651325304,0.1016459651325304
+real_bike_sharing,ADMM,cont_hum_sq,-0.091828578909994,0.091828578909994
+real_bike_sharing,ADMM,yr_0,-0.0860995328371011,0.0860995328371011
+real_bike_sharing,ADMM,yr_1,0.0860995328370887,0.0860995328370887
+real_bike_sharing,ADMM,weathersit_3,-0.0784905011870037,0.0784905011870037
+real_bike_sharing,ADMM,hr_8,0.0739321010484256,0.0739321010484256
+real_bike_sharing,ADMM,hr_16,0.0503653282882021,0.0503653282882021
+real_bike_sharing,ADMM,season_4,0.0393188257747543,0.0393188257747543
+real_bike_sharing,CoordinateDescent,hr_4,-0.5558021774774453,0.5558021774774453
+real_bike_sharing,CoordinateDescent,hr_3,-0.4902223884375388,0.4902223884375388
+real_bike_sharing,CoordinateDescent,hr_2,-0.4180428809319849,0.4180428809319849
+real_bike_sharing,CoordinateDescent,hr_5,-0.3874990191094985,0.3874990191094985
+real_bike_sharing,CoordinateDescent,hr_1,-0.3375934742810301,0.3375934742810301
+real_bike_sharing,CoordinateDescent,hr_0,-0.2239979998155232,0.2239979998155232
+real_bike_sharing,CoordinateDescent,temp,0.1729507449529267,0.1729507449529267
+real_bike_sharing,CoordinateDescent,yr_0,-0.1724195139613855,0.1724195139613855
+real_bike_sharing,CoordinateDescent,hr_6,-0.1672103854463195,0.1672103854463195
+real_bike_sharing,CoordinateDescent,atemp,0.1345787425913104,0.1345787425913104
+real_bike_sharing,CoordinateDescent,hr_17,0.1306031274572706,0.1306031274572706
+real_bike_sharing,CoordinateDescent,season_1,-0.1176762487911664,0.1176762487911664
+real_bike_sharing,CoordinateDescent,hr_23,-0.1058351330391156,0.1058351330391156
+real_bike_sharing,CoordinateDescent,hr_18,0.0995299495370668,0.0995299495370668
+real_bike_sharing,CoordinateDescent,cont_hum_sq,-0.0938101693980173,0.0938101693980173
+real_bike_sharing,CoordinateDescent,weathersit_3,-0.0782739194047799,0.0782739194047799
+real_bike_sharing,CoordinateDescent,hr_8,0.0691022292407821,0.0691022292407821
+real_bike_sharing,CoordinateDescent,hr_16,0.0496702156834186,0.0496702156834186
+real_bike_sharing,CoordinateDescent,season_4,0.0395478253857603,0.0395478253857603
+real_bike_sharing,CoordinateDescent,windspeed_x_weathersit_3,-0.0385235049719782,0.0385235049719782
+real_bike_sharing,FISTA,hr_4,-0.5570416475852332,0.5570416475852332
+real_bike_sharing,FISTA,hr_3,-0.489926615163947,0.489926615163947
+real_bike_sharing,FISTA,hr_2,-0.4183368656314631,0.4183368656314631
+real_bike_sharing,FISTA,hr_5,-0.3886192431905838,0.3886192431905838
+real_bike_sharing,FISTA,hr_1,-0.3378056158115522,0.3378056158115522
+real_bike_sharing,FISTA,hr_0,-0.2242269017538192,0.2242269017538192
+real_bike_sharing,FISTA,atemp,0.1956756893120454,0.1956756893120454
+real_bike_sharing,FISTA,hr_6,-0.168483719522779,0.168483719522779
+real_bike_sharing,FISTA,hr_17,0.1300092538138278,0.1300092538138278
+real_bike_sharing,FISTA,season_1,-0.1190934595092971,0.1190934595092971
+real_bike_sharing,FISTA,temp,0.108432775464345,0.108432775464345
+real_bike_sharing,FISTA,hr_23,-0.1070944453964832,0.1070944453964832
+real_bike_sharing,FISTA,hr_18,0.0995109585726174,0.0995109585726174
+real_bike_sharing,FISTA,cont_hum_sq,-0.0941085258499373,0.0941085258499373
+real_bike_sharing,FISTA,yr_1,0.0863037935705314,0.0863037935705314
+real_bike_sharing,FISTA,yr_0,-0.0863037935705314,0.0863037935705314
+real_bike_sharing,FISTA,weathersit_3,-0.0782081899329989,0.0782081899329989
+real_bike_sharing,FISTA,hr_8,0.0691323734835941,0.0691323734835941
+real_bike_sharing,FISTA,hr_16,0.0498598983572731,0.0498598983572731
+real_bike_sharing,FISTA,atemp_x_hr_19,0.041729402028933,0.041729402028933
+real_bike_sharing,ISTA,hr_4,-0.5041411354929644,0.5041411354929644
+real_bike_sharing,ISTA,hr_3,-0.4241683433995917,0.4241683433995917
+real_bike_sharing,ISTA,hr_5,-0.3842510585920259,0.3842510585920259
+real_bike_sharing,ISTA,hr_2,-0.3754897525131644,0.3754897525131644
+real_bike_sharing,ISTA,hr_1,-0.3054524757470271,0.3054524757470271
+real_bike_sharing,ISTA,hr_0,-0.2052222457515101,0.2052222457515101
+real_bike_sharing,ISTA,hr_6,-0.1672275958352168,0.1672275958352168
+real_bike_sharing,ISTA,temp,0.1578025658857156,0.1578025658857156
+real_bike_sharing,ISTA,atemp,0.1536667042962277,0.1536667042962277
+real_bike_sharing,ISTA,hr_17,0.1331255095501317,0.1331255095501317
+real_bike_sharing,ISTA,hr_23,-0.1052458352296844,0.1052458352296844
+real_bike_sharing,ISTA,hr_18,0.1039435984442582,0.1039435984442582
+real_bike_sharing,ISTA,season_1,-0.1038836196720432,0.1038836196720432
+real_bike_sharing,ISTA,yr_0,-0.0857489700276459,0.0857489700276459
+real_bike_sharing,ISTA,yr_1,0.0857489700276459,0.0857489700276459
+real_bike_sharing,ISTA,cont_hum_sq,-0.0832583394954449,0.0832583394954449
+real_bike_sharing,ISTA,weathersit_3,-0.0791898892193347,0.0791898892193347
+real_bike_sharing,ISTA,hr_8,0.0754860102904781,0.0754860102904781
+real_bike_sharing,ISTA,hr_16,0.0519299735808557,0.0519299735808557
+real_bike_sharing,ISTA,hum_x_hr_3,-0.041222271413239,0.041222271413239
+real_bike_sharing,SmoothedLBFGS,hr_4,-0.5530993092322697,0.5530993092322697
+real_bike_sharing,SmoothedLBFGS,hr_3,-0.474101901530663,0.474101901530663
+real_bike_sharing,SmoothedLBFGS,hr_2,-0.4147967998352176,0.4147967998352176
+real_bike_sharing,SmoothedLBFGS,hr_5,-0.3925640528018835,0.3925640528018835
+real_bike_sharing,SmoothedLBFGS,hr_1,-0.3368435472326817,0.3368435472326817
+real_bike_sharing,SmoothedLBFGS,hr_0,-0.220109176649887,0.220109176649887
+real_bike_sharing,SmoothedLBFGS,hr_6,-0.1648570772517052,0.1648570772517052
+real_bike_sharing,SmoothedLBFGS,temp,0.1601422569836255,0.1601422569836255
+real_bike_sharing,SmoothedLBFGS,atemp,0.1507969379410538,0.1507969379410538
+real_bike_sharing,SmoothedLBFGS,hr_17,0.1290648760325124,0.1290648760325124
+real_bike_sharing,SmoothedLBFGS,season_1,-0.1123504993815119,0.1123504993815119
+real_bike_sharing,SmoothedLBFGS,hr_23,-0.1071627988604363,0.1071627988604363
+real_bike_sharing,SmoothedLBFGS,hr_18,0.1063807552954312,0.1063807552954312
+real_bike_sharing,SmoothedLBFGS,cont_hum_sq,-0.0910015084031253,0.0910015084031253
+real_bike_sharing,SmoothedLBFGS,hr_8,0.0867131043374366,0.0867131043374366
+real_bike_sharing,SmoothedLBFGS,yr_1,0.0858391678395556,0.0858391678395556
+real_bike_sharing,SmoothedLBFGS,yr_0,-0.0858391678395556,0.0858391678395556
+real_bike_sharing,SmoothedLBFGS,weathersit_3,-0.079424518861773,0.079424518861773
+real_bike_sharing,SmoothedLBFGS,season_4,0.0491123018249509,0.0491123018249509
+real_bike_sharing,SmoothedLBFGS,hr_16,0.0490443299516359,0.0490443299516359
+real_bike_sharing,Subgradient,hr_4,-0.1640804000941461,0.1640804000941461
+real_bike_sharing,Subgradient,hr_3,-0.1436098994983072,0.1436098994983072
+real_bike_sharing,Subgradient,hum_x_hr_4,-0.1315113396442633,0.1315113396442633
+real_bike_sharing,Subgradient,hr_2,-0.1223702319623118,0.1223702319623118
+real_bike_sharing,Subgradient,hr_5,-0.1189513725362481,0.1189513725362481
+real_bike_sharing,Subgradient,hum_x_hr_3,-0.117306347332272,0.117306347332272
+real_bike_sharing,Subgradient,hum_x_hr_2,-0.0993679109109376,0.0993679109109376
+real_bike_sharing,Subgradient,temp,0.0982315885222805,0.0982315885222805
+real_bike_sharing,Subgradient,hr_1,-0.0980584394151104,0.0980584394151104
+real_bike_sharing,Subgradient,windspeed_x_hr_4,-0.0968140281582125,0.0968140281582125
+real_bike_sharing,Subgradient,atemp,0.0960847529162416,0.0960847529162416
+real_bike_sharing,Subgradient,hum_x_hr_5,-0.0884920462683254,0.0884920462683254
+real_bike_sharing,Subgradient,atemp_x_hr_4,-0.0845802510198028,0.0845802510198028
+real_bike_sharing,Subgradient,atemp_x_hr_3,-0.0819456039253756,0.0819456039253756
+real_bike_sharing,Subgradient,hum_x_hr_1,-0.0797094957366663,0.0797094957366663
+real_bike_sharing,Subgradient,yr_0,-0.078677726689212,0.078677726689212
+real_bike_sharing,Subgradient,yr_1,0.078677726689212,0.078677726689212
+real_bike_sharing,Subgradient,windspeed_x_hr_5,-0.076170592846442,0.076170592846442
+real_bike_sharing,Subgradient,temp_x_hr_4,-0.074537729652473,0.074537729652473
+real_bike_sharing,Subgradient,windspeed_x_hr_3,-0.0741941170761147,0.0741941170761147
+real_wine_quality,ADMM,chem_total sulfur dioxide_x_sulphates,-0.2220635988062961,0.2220635988062961
+real_wine_quality,ADMM,chem_fixed acidity_x_residual sugar,0.1850478125598706,0.1850478125598706
+real_wine_quality,ADMM,chem_free sulfur dioxide_sq,-0.1811844966683316,0.1811844966683316
+real_wine_quality,ADMM,wine_type_red_x_fixed acidity,0.1740372288438873,0.1740372288438873
+real_wine_quality,ADMM,chem_free sulfur dioxide_x_alcohol,0.1462088750358584,0.1462088750358584
+real_wine_quality,ADMM,chem_alcohol_sq,0.1402299895522223,0.1402299895522223
+real_wine_quality,ADMM,density,-0.1174603326298461,0.1174603326298461
+real_wine_quality,ADMM,chem_density_sq,-0.1086657637557555,0.1086657637557555
+real_wine_quality,ADMM,chem_pH_x_alcohol,0.104643253057472,0.104643253057472
+real_wine_quality,ADMM,chem_residual sugar_x_free sulfur dioxide,-0.1034132608217635,0.1034132608217635
+real_wine_quality,ADMM,chem_total sulfur dioxide_x_alcohol,0.095627085619388,0.095627085619388
+real_wine_quality,ADMM,chem_sulphates_x_alcohol,0.0927645943941323,0.0927645943941323
+real_wine_quality,ADMM,chem_volatile acidity_x_density,-0.0883459096983123,0.0883459096983123
+real_wine_quality,ADMM,volatile acidity,-0.0865319755523162,0.0865319755523162
+real_wine_quality,ADMM,chem_pH_x_sulphates,0.0853294306418814,0.0853294306418814
+real_wine_quality,ADMM,chem_citric acid_x_pH,0.0844498983452519,0.0844498983452519
+real_wine_quality,ADMM,chem_citric acid_x_sulphates,-0.0798808557477396,0.0798808557477396
+real_wine_quality,ADMM,chem_citric acid_sq,-0.0793316061907896,0.0793316061907896
+real_wine_quality,ADMM,chem_free sulfur dioxide_x_sulphates,0.0773923467639482,0.0773923467639482
+real_wine_quality,ADMM,chem_residual sugar_x_density,0.0746872222373158,0.0746872222373158
+real_wine_quality,CoordinateDescent,chem_total sulfur dioxide_x_sulphates,-0.2705963597364397,0.2705963597364397
+real_wine_quality,CoordinateDescent,volatile acidity,-0.2696241110070615,0.2696241110070615
+real_wine_quality,CoordinateDescent,wine_type_red_x_fixed acidity,0.2297494842128846,0.2297494842128846
+real_wine_quality,CoordinateDescent,density,-0.2263995982225685,0.2263995982225685
+real_wine_quality,CoordinateDescent,chem_fixed acidity_x_residual sugar,0.202286127205573,0.202286127205573
+real_wine_quality,CoordinateDescent,chem_total sulfur dioxide_x_alcohol,0.1911334923823884,0.1911334923823884
+real_wine_quality,CoordinateDescent,chem_free sulfur dioxide_sq,-0.1703512380223192,0.1703512380223192
+real_wine_quality,CoordinateDescent,chem_residual sugar_x_free sulfur dioxide,-0.1321648853502351,0.1321648853502351
+real_wine_quality,CoordinateDescent,chem_free sulfur dioxide_x_sulphates,0.1049747603523853,0.1049747603523853
+real_wine_quality,CoordinateDescent,chem_density_x_sulphates,0.1036608815953832,0.1036608815953832
+real_wine_quality,CoordinateDescent,chem_pH_x_alcohol,0.1004647540159118,0.1004647540159118
+real_wine_quality,CoordinateDescent,chem_citric acid_x_sulphates,-0.0974806626692142,0.0974806626692142
+real_wine_quality,CoordinateDescent,chem_residual sugar_x_total sulfur dioxide,0.0959774136316112,0.0959774136316112
+real_wine_quality,CoordinateDescent,chem_free sulfur dioxide_x_density,0.095141726119546,0.095141726119546
+real_wine_quality,CoordinateDescent,alcohol,0.0946393901877452,0.0946393901877452
+real_wine_quality,CoordinateDescent,residual sugar,0.0831039128795271,0.0831039128795271
+real_wine_quality,CoordinateDescent,chem_citric acid_x_pH,0.0820474660970644,0.0820474660970644
+real_wine_quality,CoordinateDescent,wine_type_red_x_free sulfur dioxide,-0.0792422637777982,0.0792422637777982
+real_wine_quality,CoordinateDescent,chem_citric acid_sq,-0.0754668279460139,0.0754668279460139
+real_wine_quality,CoordinateDescent,chem_volatile acidity_x_residual sugar,-0.0708132371225611,0.0708132371225611
+real_wine_quality,FISTA,chem_fixed acidity_x_residual sugar,0.3213681782033418,0.3213681782033418
+real_wine_quality,FISTA,chem_total sulfur dioxide_x_sulphates,-0.2903176031837222,0.2903176031837222
+real_wine_quality,FISTA,wine_type_red_x_fixed acidity,0.2703044313664875,0.2703044313664875
+real_wine_quality,FISTA,density,-0.2294483165243878,0.2294483165243878
+real_wine_quality,FISTA,chem_alcohol_sq,0.1936450789162998,0.1936450789162998
+real_wine_quality,FISTA,chem_free sulfur dioxide_sq,-0.1853558802784973,0.1853558802784973
+real_wine_quality,FISTA,chem_volatile acidity_x_density,-0.1560004240516007,0.1560004240516007
+real_wine_quality,FISTA,chem_citric acid_x_pH,0.1550520562324783,0.1550520562324783
+real_wine_quality,FISTA,chem_free sulfur dioxide_x_sulphates,0.1430876197369883,0.1430876197369883
+real_wine_quality,FISTA,chem_free sulfur dioxide_x_alcohol,0.1345998855539548,0.1345998855539548
+real_wine_quality,FISTA,chem_total sulfur dioxide_x_alcohol,0.1264020733693464,0.1264020733693464
+real_wine_quality,FISTA,chem_citric acid_x_sulphates,-0.1176079510623977,0.1176079510623977
+real_wine_quality,FISTA,chem_sulphates_x_alcohol,0.1049466640995194,0.1049466640995194
+real_wine_quality,FISTA,chem_pH_x_sulphates,0.1030714182022606,0.1030714182022606
+real_wine_quality,FISTA,volatile acidity,-0.0981617447926275,0.0981617447926275
+real_wine_quality,FISTA,chem_residual sugar_x_free sulfur dioxide,-0.0881274345283513,0.0881274345283513
+real_wine_quality,FISTA,wine_type_red_x_free sulfur dioxide,-0.0815479770053091,0.0815479770053091
+real_wine_quality,FISTA,chem_fixed acidity_sq,-0.0728517590769741,0.0728517590769741
+real_wine_quality,FISTA,chem_citric acid_sq,-0.0720715941623402,0.0720715941623402
+real_wine_quality,FISTA,chem_fixed acidity_x_sulphates,0.0671082335802284,0.0671082335802284
+real_wine_quality,ISTA,chem_free sulfur dioxide_sq,-0.1577403865188578,0.1577403865188578
+real_wine_quality,ISTA,chem_total sulfur dioxide_x_sulphates,-0.1336915542394139,0.1336915542394139
+real_wine_quality,ISTA,chem_free sulfur dioxide_x_alcohol,0.1158280409630242,0.1158280409630242
+real_wine_quality,ISTA,wine_type_red_x_fixed acidity,0.1127619003122593,0.1127619003122593
+real_wine_quality,ISTA,chem_alcohol_sq,0.1006059185074364,0.1006059185074364
+real_wine_quality,ISTA,chem_fixed acidity_x_residual sugar,0.099097455017953,0.099097455017953
+real_wine_quality,ISTA,density,-0.0937706921550238,0.0937706921550238
+real_wine_quality,ISTA,chem_density_sq,-0.0907541038872515,0.0907541038872515
+real_wine_quality,ISTA,chem_pH_x_alcohol,0.0859295336119008,0.0859295336119008
+real_wine_quality,ISTA,chem_citric acid_sq,-0.075926460300635,0.075926460300635
+real_wine_quality,ISTA,chem_volatile acidity_x_density,-0.0735069361597439,0.0735069361597439
+real_wine_quality,ISTA,volatile acidity,-0.0727689688530968,0.0727689688530968
+real_wine_quality,ISTA,chem_residual sugar_x_free sulfur dioxide,-0.0701700531401711,0.0701700531401711
+real_wine_quality,ISTA,chem_volatile acidity_x_pH,-0.0688358109999442,0.0688358109999442
+real_wine_quality,ISTA,chem_sulphates_x_alcohol,0.0672956440040432,0.0672956440040432
+real_wine_quality,ISTA,wine_type_red_x_free sulfur dioxide,-0.0632805417309931,0.0632805417309931
+real_wine_quality,ISTA,wine_type_red_x_volatile acidity,0.05741506523051,0.05741506523051
+real_wine_quality,ISTA,chem_residual sugar_x_density,0.0566963476925676,0.0566963476925676
+real_wine_quality,ISTA,residual sugar,0.0557841516737488,0.0557841516737488
+real_wine_quality,ISTA,chem_total sulfur dioxide_x_alcohol,0.0557338330510754,0.0557338330510754
+real_wine_quality,SmoothedLBFGS,chem_fixed acidity_x_residual sugar,0.326193260611715,0.326193260611715
+real_wine_quality,SmoothedLBFGS,chem_total sulfur dioxide_x_sulphates,-0.2890495842317953,0.2890495842317953
+real_wine_quality,SmoothedLBFGS,wine_type_red_x_fixed acidity,0.2699719438507708,0.2699719438507708
+real_wine_quality,SmoothedLBFGS,chem_alcohol_sq,0.1997006299244338,0.1997006299244338
+real_wine_quality,SmoothedLBFGS,chem_free sulfur dioxide_sq,-0.1855443628654433,0.1855443628654433
+real_wine_quality,SmoothedLBFGS,chem_citric acid_x_pH,0.1553165284937783,0.1553165284937783
+real_wine_quality,SmoothedLBFGS,chem_free sulfur dioxide_x_sulphates,0.1410747378314786,0.1410747378314786
+real_wine_quality,SmoothedLBFGS,density,-0.1390929896712503,0.1390929896712503
+real_wine_quality,SmoothedLBFGS,chem_total sulfur dioxide_x_alcohol,0.1335861881083497,0.1335861881083497
+real_wine_quality,SmoothedLBFGS,chem_volatile acidity_x_density,-0.1298257607023908,0.1298257607023908
+real_wine_quality,SmoothedLBFGS,chem_free sulfur dioxide_x_alcohol,0.1294549695897986,0.1294549695897986
+real_wine_quality,SmoothedLBFGS,volatile acidity,-0.118872752217773,0.118872752217773
+real_wine_quality,SmoothedLBFGS,chem_citric acid_x_sulphates,-0.1172155225073369,0.1172155225073369
+real_wine_quality,SmoothedLBFGS,chem_sulphates_x_alcohol,0.1021964788241886,0.1021964788241886
+real_wine_quality,SmoothedLBFGS,chem_pH_x_sulphates,0.1021434341034724,0.1021434341034724
+real_wine_quality,SmoothedLBFGS,chem_residual sugar_x_free sulfur dioxide,-0.0904928019114613,0.0904928019114613
+real_wine_quality,SmoothedLBFGS,chem_density_sq,-0.0828899344951486,0.0828899344951486
+real_wine_quality,SmoothedLBFGS,wine_type_red_x_free sulfur dioxide,-0.0825646095281559,0.0825646095281559
+real_wine_quality,SmoothedLBFGS,chem_citric acid_sq,-0.0713781966631645,0.0713781966631645
+real_wine_quality,SmoothedLBFGS,chem_fixed acidity_sq,-0.0693258207619756,0.0693258207619756
+real_wine_quality,Subgradient,chem_alcohol_sq,0.0820121327891153,0.0820121327891153
+real_wine_quality,Subgradient,chem_density_x_alcohol,0.0790341343785508,0.0790341343785508
+real_wine_quality,Subgradient,alcohol,0.0788322213860374,0.0788322213860374
+real_wine_quality,Subgradient,chem_pH_x_alcohol,0.0741749522667474,0.0741749522667474
+real_wine_quality,Subgradient,chem_sulphates_x_alcohol,0.0397769665560698,0.0397769665560698
+real_wine_quality,Subgradient,chem_free sulfur dioxide_sq,-0.0392391882318585,0.0392391882318585
+real_wine_quality,Subgradient,chem_free sulfur dioxide_x_alcohol,0.0388065418495815,0.0388065418495815
+real_wine_quality,Subgradient,chem_volatile acidity_x_total sulfur dioxide,-0.0372539491794253,0.0372539491794253
+real_wine_quality,Subgradient,chem_volatile acidity_x_density,-0.0356780688826356,0.0356780688826356
+real_wine_quality,Subgradient,volatile acidity,-0.0355087747599576,0.0355087747599576
+real_wine_quality,Subgradient,density,-0.0345149815854506,0.0345149815854506
+real_wine_quality,Subgradient,chem_density_sq,-0.0343215226222087,0.0343215226222087
+real_wine_quality,Subgradient,chem_volatile acidity_x_pH,-0.0336271878719963,0.0336271878719963
+real_wine_quality,Subgradient,chem_fixed acidity_x_alcohol,0.032244633217065,0.032244633217065
+real_wine_quality,Subgradient,chem_residual sugar_x_alcohol,0.0281327492167679,0.0281327492167679
+real_wine_quality,Subgradient,chem_fixed acidity_x_volatile acidity,-0.0269213225840212,0.0269213225840212
+real_wine_quality,Subgradient,chem_volatile acidity_sq,-0.0245140266577536,0.0245140266577536
+real_wine_quality,Subgradient,chem_chlorides_x_total sulfur dioxide,-0.0224919397672174,0.0224919397672174
+real_wine_quality,Subgradient,chem_fixed acidity_x_residual sugar,0.0209725574056231,0.0209725574056231
+real_wine_quality,Subgradient,chem_citric acid_x_alcohol,0.0208817942236595,0.0208817942236595

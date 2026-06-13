@@ -1,0 +1,121 @@
+dataset,algorithm,feature,coefficient,abs_coefficient
+real_wine_quality,ADMM,chem_total sulfur dioxide_x_sulphates,-0.22206359880629614,0.22206359880629614
+real_wine_quality,ADMM,chem_fixed acidity_x_residual sugar,0.18504781255987063,0.18504781255987063
+real_wine_quality,ADMM,chem_free sulfur dioxide_sq,-0.1811844966683316,0.1811844966683316
+real_wine_quality,ADMM,wine_type_red_x_fixed acidity,0.17403722884388734,0.17403722884388734
+real_wine_quality,ADMM,chem_free sulfur dioxide_x_alcohol,0.1462088750358584,0.1462088750358584
+real_wine_quality,ADMM,chem_alcohol_sq,0.1402299895522223,0.1402299895522223
+real_wine_quality,ADMM,density,-0.11746033262984618,0.11746033262984618
+real_wine_quality,ADMM,chem_density_sq,-0.10866576375575554,0.10866576375575554
+real_wine_quality,ADMM,chem_pH_x_alcohol,0.104643253057472,0.104643253057472
+real_wine_quality,ADMM,chem_residual sugar_x_free sulfur dioxide,-0.10341326082176354,0.10341326082176354
+real_wine_quality,ADMM,chem_total sulfur dioxide_x_alcohol,0.09562708561938804,0.09562708561938804
+real_wine_quality,ADMM,chem_sulphates_x_alcohol,0.09276459439413236,0.09276459439413236
+real_wine_quality,ADMM,chem_volatile acidity_x_density,-0.08834590969831232,0.08834590969831232
+real_wine_quality,ADMM,volatile acidity,-0.08653197555231626,0.08653197555231626
+real_wine_quality,ADMM,chem_pH_x_sulphates,0.08532943064188145,0.08532943064188145
+real_wine_quality,ADMM,chem_citric acid_x_pH,0.08444989834525196,0.08444989834525196
+real_wine_quality,ADMM,chem_citric acid_x_sulphates,-0.07988085574773966,0.07988085574773966
+real_wine_quality,ADMM,chem_citric acid_sq,-0.07933160619078962,0.07933160619078962
+real_wine_quality,ADMM,chem_free sulfur dioxide_x_sulphates,0.07739234676394824,0.07739234676394824
+real_wine_quality,ADMM,chem_residual sugar_x_density,0.07468722223731589,0.07468722223731589
+real_wine_quality,CoordinateDescent,chem_total sulfur dioxide_x_sulphates,-0.2705963597364397,0.2705963597364397
+real_wine_quality,CoordinateDescent,volatile acidity,-0.2696241110070615,0.2696241110070615
+real_wine_quality,CoordinateDescent,wine_type_red_x_fixed acidity,0.22974948421288466,0.22974948421288466
+real_wine_quality,CoordinateDescent,density,-0.2263995982225685,0.2263995982225685
+real_wine_quality,CoordinateDescent,chem_fixed acidity_x_residual sugar,0.20228612720557304,0.20228612720557304
+real_wine_quality,CoordinateDescent,chem_total sulfur dioxide_x_alcohol,0.19113349238238847,0.19113349238238847
+real_wine_quality,CoordinateDescent,chem_free sulfur dioxide_sq,-0.17035123802231927,0.17035123802231927
+real_wine_quality,CoordinateDescent,chem_residual sugar_x_free sulfur dioxide,-0.13216488535023516,0.13216488535023516
+real_wine_quality,CoordinateDescent,chem_free sulfur dioxide_x_sulphates,0.10497476035238537,0.10497476035238537
+real_wine_quality,CoordinateDescent,chem_density_x_sulphates,0.10366088159538327,0.10366088159538327
+real_wine_quality,CoordinateDescent,chem_pH_x_alcohol,0.10046475401591187,0.10046475401591187
+real_wine_quality,CoordinateDescent,chem_citric acid_x_sulphates,-0.09748066266921428,0.09748066266921428
+real_wine_quality,CoordinateDescent,chem_residual sugar_x_total sulfur dioxide,0.09597741363161123,0.09597741363161123
+real_wine_quality,CoordinateDescent,chem_free sulfur dioxide_x_density,0.09514172611954601,0.09514172611954601
+real_wine_quality,CoordinateDescent,alcohol,0.09463939018774524,0.09463939018774524
+real_wine_quality,CoordinateDescent,residual sugar,0.08310391287952719,0.08310391287952719
+real_wine_quality,CoordinateDescent,chem_citric acid_x_pH,0.0820474660970644,0.0820474660970644
+real_wine_quality,CoordinateDescent,wine_type_red_x_free sulfur dioxide,-0.07924226377779824,0.07924226377779824
+real_wine_quality,CoordinateDescent,chem_citric acid_sq,-0.07546682794601399,0.07546682794601399
+real_wine_quality,CoordinateDescent,chem_volatile acidity_x_residual sugar,-0.07081323712256118,0.07081323712256118
+real_wine_quality,FISTA,chem_fixed acidity_x_residual sugar,0.3213681782033418,0.3213681782033418
+real_wine_quality,FISTA,chem_total sulfur dioxide_x_sulphates,-0.2903176031837222,0.2903176031837222
+real_wine_quality,FISTA,wine_type_red_x_fixed acidity,0.2703044313664875,0.2703044313664875
+real_wine_quality,FISTA,density,-0.22944831652438782,0.22944831652438782
+real_wine_quality,FISTA,chem_alcohol_sq,0.19364507891629987,0.19364507891629987
+real_wine_quality,FISTA,chem_free sulfur dioxide_sq,-0.18535588027849736,0.18535588027849736
+real_wine_quality,FISTA,chem_volatile acidity_x_density,-0.15600042405160078,0.15600042405160078
+real_wine_quality,FISTA,chem_citric acid_x_pH,0.15505205623247836,0.15505205623247836
+real_wine_quality,FISTA,chem_free sulfur dioxide_x_sulphates,0.1430876197369883,0.1430876197369883
+real_wine_quality,FISTA,chem_free sulfur dioxide_x_alcohol,0.13459988555395486,0.13459988555395486
+real_wine_quality,FISTA,chem_total sulfur dioxide_x_alcohol,0.12640207336934642,0.12640207336934642
+real_wine_quality,FISTA,chem_citric acid_x_sulphates,-0.1176079510623977,0.1176079510623977
+real_wine_quality,FISTA,chem_sulphates_x_alcohol,0.10494666409951944,0.10494666409951944
+real_wine_quality,FISTA,chem_pH_x_sulphates,0.10307141820226069,0.10307141820226069
+real_wine_quality,FISTA,volatile acidity,-0.09816174479262758,0.09816174479262758
+real_wine_quality,FISTA,chem_residual sugar_x_free sulfur dioxide,-0.08812743452835135,0.08812743452835135
+real_wine_quality,FISTA,wine_type_red_x_free sulfur dioxide,-0.08154797700530911,0.08154797700530911
+real_wine_quality,FISTA,chem_fixed acidity_sq,-0.07285175907697418,0.07285175907697418
+real_wine_quality,FISTA,chem_citric acid_sq,-0.07207159416234028,0.07207159416234028
+real_wine_quality,FISTA,chem_fixed acidity_x_sulphates,0.06710823358022844,0.06710823358022844
+real_wine_quality,ISTA,chem_free sulfur dioxide_sq,-0.15774038651885788,0.15774038651885788
+real_wine_quality,ISTA,chem_total sulfur dioxide_x_sulphates,-0.13369155423941398,0.13369155423941398
+real_wine_quality,ISTA,chem_free sulfur dioxide_x_alcohol,0.11582804096302429,0.11582804096302429
+real_wine_quality,ISTA,wine_type_red_x_fixed acidity,0.1127619003122593,0.1127619003122593
+real_wine_quality,ISTA,chem_alcohol_sq,0.1006059185074364,0.1006059185074364
+real_wine_quality,ISTA,chem_fixed acidity_x_residual sugar,0.09909745501795303,0.09909745501795303
+real_wine_quality,ISTA,density,-0.0937706921550238,0.0937706921550238
+real_wine_quality,ISTA,chem_density_sq,-0.0907541038872515,0.0907541038872515
+real_wine_quality,ISTA,chem_pH_x_alcohol,0.08592953361190087,0.08592953361190087
+real_wine_quality,ISTA,chem_citric acid_sq,-0.07592646030063507,0.07592646030063507
+real_wine_quality,ISTA,chem_volatile acidity_x_density,-0.07350693615974398,0.07350693615974398
+real_wine_quality,ISTA,volatile acidity,-0.07276896885309689,0.07276896885309689
+real_wine_quality,ISTA,chem_residual sugar_x_free sulfur dioxide,-0.07017005314017118,0.07017005314017118
+real_wine_quality,ISTA,chem_volatile acidity_x_pH,-0.06883581099994422,0.06883581099994422
+real_wine_quality,ISTA,chem_sulphates_x_alcohol,0.06729564400404328,0.06729564400404328
+real_wine_quality,ISTA,wine_type_red_x_free sulfur dioxide,-0.06328054173099318,0.06328054173099318
+real_wine_quality,ISTA,wine_type_red_x_volatile acidity,0.057415065230510084,0.057415065230510084
+real_wine_quality,ISTA,chem_residual sugar_x_density,0.05669634769256764,0.05669634769256764
+real_wine_quality,ISTA,residual sugar,0.0557841516737488,0.0557841516737488
+real_wine_quality,ISTA,chem_total sulfur dioxide_x_alcohol,0.05573383305107546,0.05573383305107546
+real_wine_quality,SmoothedLBFGS,chem_fixed acidity_x_residual sugar,0.32619326061171505,0.32619326061171505
+real_wine_quality,SmoothedLBFGS,chem_total sulfur dioxide_x_sulphates,-0.28904958423179533,0.28904958423179533
+real_wine_quality,SmoothedLBFGS,wine_type_red_x_fixed acidity,0.2699719438507708,0.2699719438507708
+real_wine_quality,SmoothedLBFGS,chem_alcohol_sq,0.19970062992443385,0.19970062992443385
+real_wine_quality,SmoothedLBFGS,chem_free sulfur dioxide_sq,-0.1855443628654433,0.1855443628654433
+real_wine_quality,SmoothedLBFGS,chem_citric acid_x_pH,0.15531652849377836,0.15531652849377836
+real_wine_quality,SmoothedLBFGS,chem_free sulfur dioxide_x_sulphates,0.1410747378314786,0.1410747378314786
+real_wine_quality,SmoothedLBFGS,density,-0.13909298967125036,0.13909298967125036
+real_wine_quality,SmoothedLBFGS,chem_total sulfur dioxide_x_alcohol,0.13358618810834977,0.13358618810834977
+real_wine_quality,SmoothedLBFGS,chem_volatile acidity_x_density,-0.12982576070239082,0.12982576070239082
+real_wine_quality,SmoothedLBFGS,chem_free sulfur dioxide_x_alcohol,0.12945496958979866,0.12945496958979866
+real_wine_quality,SmoothedLBFGS,volatile acidity,-0.11887275221777305,0.11887275221777305
+real_wine_quality,SmoothedLBFGS,chem_citric acid_x_sulphates,-0.11721552250733698,0.11721552250733698
+real_wine_quality,SmoothedLBFGS,chem_sulphates_x_alcohol,0.1021964788241886,0.1021964788241886
+real_wine_quality,SmoothedLBFGS,chem_pH_x_sulphates,0.10214343410347243,0.10214343410347243
+real_wine_quality,SmoothedLBFGS,chem_residual sugar_x_free sulfur dioxide,-0.09049280191146138,0.09049280191146138
+real_wine_quality,SmoothedLBFGS,chem_density_sq,-0.08288993449514867,0.08288993449514867
+real_wine_quality,SmoothedLBFGS,wine_type_red_x_free sulfur dioxide,-0.08256460952815597,0.08256460952815597
+real_wine_quality,SmoothedLBFGS,chem_citric acid_sq,-0.07137819666316451,0.07137819666316451
+real_wine_quality,SmoothedLBFGS,chem_fixed acidity_sq,-0.06932582076197562,0.06932582076197562
+real_wine_quality,Subgradient,chem_alcohol_sq,0.08201213278911533,0.08201213278911533
+real_wine_quality,Subgradient,chem_density_x_alcohol,0.07903413437855086,0.07903413437855086
+real_wine_quality,Subgradient,alcohol,0.07883222138603746,0.07883222138603746
+real_wine_quality,Subgradient,chem_pH_x_alcohol,0.0741749522667474,0.0741749522667474
+real_wine_quality,Subgradient,chem_sulphates_x_alcohol,0.039776966556069854,0.039776966556069854
+real_wine_quality,Subgradient,chem_free sulfur dioxide_sq,-0.0392391882318585,0.0392391882318585
+real_wine_quality,Subgradient,chem_free sulfur dioxide_x_alcohol,0.03880654184958155,0.03880654184958155
+real_wine_quality,Subgradient,chem_volatile acidity_x_total sulfur dioxide,-0.03725394917942534,0.03725394917942534
+real_wine_quality,Subgradient,chem_volatile acidity_x_density,-0.035678068882635666,0.035678068882635666
+real_wine_quality,Subgradient,volatile acidity,-0.03550877475995761,0.03550877475995761
+real_wine_quality,Subgradient,density,-0.03451498158545063,0.03451498158545063
+real_wine_quality,Subgradient,chem_density_sq,-0.0343215226222087,0.0343215226222087
+real_wine_quality,Subgradient,chem_volatile acidity_x_pH,-0.03362718787199634,0.03362718787199634
+real_wine_quality,Subgradient,chem_fixed acidity_x_alcohol,0.03224463321706501,0.03224463321706501
+real_wine_quality,Subgradient,chem_residual sugar_x_alcohol,0.02813274921676794,0.02813274921676794
+real_wine_quality,Subgradient,chem_fixed acidity_x_volatile acidity,-0.02692132258402125,0.02692132258402125
+real_wine_quality,Subgradient,chem_volatile acidity_sq,-0.024514026657753655,0.024514026657753655
+real_wine_quality,Subgradient,chem_chlorides_x_total sulfur dioxide,-0.022491939767217493,0.022491939767217493
+real_wine_quality,Subgradient,chem_fixed acidity_x_residual sugar,0.020972557405623163,0.020972557405623163
+real_wine_quality,Subgradient,chem_citric acid_x_alcohol,0.020881794223659513,0.020881794223659513

@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.mplconfig/
+
+# LaTeX auxiliary files; keep report.tex and report.pdf.
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Historical/smoke outputs are not part of the final submission.
+outputs/
+outputs_smoke/
+outputs_smoke_bike_wine/

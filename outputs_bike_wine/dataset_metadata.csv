@@ -1,0 +1,12 @@
+dataset,kind,seed,train_samples,val_samples,test_samples,features,description,source
+synthetic_gaussian,synthetic,0,250,100,100,500,"AR(0.0) design, n=500, s=25, SNR=20dB",Generated sparse linear model
+synthetic_correlated,synthetic,0,300,120,120,600,"AR(0.7) design, n=600, s=35, SNR=20dB",Generated sparse linear model
+synthetic_noisy_correlated,synthetic,0,300,120,120,600,"AR(0.7) design, n=600, s=35, SNR=10dB",Generated sparse linear model
+synthetic_gaussian,synthetic,1,250,100,100,500,"AR(0.0) design, n=500, s=25, SNR=20dB",Generated sparse linear model
+synthetic_correlated,synthetic,1,300,120,120,600,"AR(0.7) design, n=600, s=35, SNR=20dB",Generated sparse linear model
+synthetic_noisy_correlated,synthetic,1,300,120,120,600,"AR(0.7) design, n=600, s=35, SNR=10dB",Generated sparse linear model
+synthetic_gaussian,synthetic,2,250,100,100,500,"AR(0.0) design, n=500, s=25, SNR=20dB",Generated sparse linear model
+synthetic_correlated,synthetic,2,300,120,120,600,"AR(0.7) design, n=600, s=35, SNR=20dB",Generated sparse linear model
+synthetic_noisy_correlated,synthetic,2,300,120,120,600,"AR(0.7) design, n=600, s=35, SNR=10dB",Generated sparse linear model
+real_bike_sharing,real,0,10427,3475,3477,207,"UCI Bike Sharing hourly demand; target is log(1 + rental count), features include weather, calendar dummies, polynomial terms, and interactions; samples=17379, features=207",https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip
+real_wine_quality,real,0,3898,1299,1300,89,"UCI Wine Quality red/white physicochemical data; target is sensory quality score, features include chemistry variables, quadratic terms, and interactions; samples=6497, features=89",https://archive.ics.uci.edu/static/public/186/wine+quality.zip
